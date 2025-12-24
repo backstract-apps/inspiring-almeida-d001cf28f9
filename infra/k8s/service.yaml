@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: inspiring-almeida-d001cf28f9-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: inspiring-almeida-d001cf28f9
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
